@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "397459740840",
+    "firebase_url": "https://articles-bec5a-default-rtdb.firebaseio.com",
+    "project_id": "articles-bec5a",
+    "storage_bucket": "articles-bec5a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:397459740840:android:9a5eea08da1605e3e84a9d",
+        "android_client_info": {
+          "package_name": "com.example.grantsuz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "397459740840-n6koub3nbf3dqdbts5b8343slv9ts53p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5Fm5GCt_27LOmloKj4kZIR37NZdQ0aCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "397459740840-n6koub3nbf3dqdbts5b8343slv9ts53p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
